@@ -1,54 +1,195 @@
 <!doctype html>
-<html lang="en">
+<html lang="id" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>modul matkul wsoj</title>
-
-    <style>
-      .header {
-        text-align: center;
-      }
-
-      .header #github {
-        color: yellow;
-      }
-
-      .container {
-        text-align: justify;
-      }
-    </style>
+    <title>Modul Matkul WSOJ — GitHub</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="header">
-      <h2>halo!</h2>
-      <h3>
-        ini merupkan pengerjaan dari modul
-        <strong id="github">github </strong>dari matkul wsoj
-      </h3>
-    </div>
+    <div class="bg-glow" aria-hidden="true"></div>
 
-    <div class="container">
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Est, tempora
-        maxime? Ad corrupti nulla sed dolore blanditiis consectetur nobis quas,
-        animi delectus asperiores libero obcaecati. Id doloremque consequatur
-        suscipit iste esse minima beatae eum. Vitae, doloremque voluptatibus!
-        Dolor, fuga magni rem nisi deleniti mollitia atque, quam cupiditate
-        error odit illo?
-      </p>
+    <nav class="navbar">
+      <div class="nav-inner">
+        <a href="#" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>WSOJ · M11</span>
+        </a>
+        <button
+          id="theme-toggle"
+          class="btn-icon"
+          type="button"
+          aria-label="Ganti tema tampilan"
+          title="Ganti tema (Gelap / Terang)"
+        >
+          <span id="theme-icon" aria-hidden="true">☀️</span>
+          <span id="theme-label">Mode Terang</span>
+        </button>
+      </div>
+    </nav>
 
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus totam
-        enim modi corrupti, vero laudantium architecto, culpa sint blanditiis
-        dolorum deserunt impedit quia deleniti dolorem obcaecati ad quos
-        eligendi veritatis consectetur hic sapiente, corporis quidem itaque?
-        Illo sapiente in modi sequi, iste magni commodi fugit molestiae eligendi
-        consequatur corrupti nesciunt quasi distinctio, vero asperiores nulla
-        omnis enim rerum quibusdam. Sequi omnis expedita necessitatibus maiores
-        iure et itaque impedit, eius alias aliquam rem magni nulla ad!
-      </p>
-    </div>
+    <main class="page">
+      <header class="hero">
+        <span class="badge">Praktikum &amp; Dokumentasi</span>
+        <h1>Halo! Selamat Datang</h1>
+        <p class="subtitle">
+          Ini merupakan pengerjaan dari modul
+          <button type="button" id="github" class="github-highlight">
+            GitHub
+          </button>
+          untuk mata kuliah <strong>WSOJ</strong>.
+        </p>
+      </header>
+
+      <section class="grid-cards" aria-label="Ringkasan materi">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🌿</div>
+          <h2>Branching Workflow</h2>
+          <p>
+            Pisahkan pengembangan fitur baru ke dalam branch tersendiri agar
+            branch utama (<code>main</code>) tetap stabil dan rapi sebelum
+            dilakukan proses <em>merge</em>.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h2>Commit Terstruktur</h2>
+          <p>
+            Simpan perubahan secara bertahap dengan pesan commit yang jelas dan
+            deskriptif sehingga riwayat pengembangan mudah dilacak oleh tim.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🚀</div>
+          <h2>Kolaborasi Remote</h2>
+          <p>
+            Sinkronkan repositori lokal ke GitHub menggunakan <code>push</code>
+            dan <code>pull</code> untuk berkolaborasi serta mendokumentasikan
+            proyek.
+          </p>
+        </article>
+      </section>
+
+      <section class="panel" aria-labelledby="cheatsheet-title">
+        <div class="panel-header">
+          <div>
+            <h2 id="cheatsheet-title">Perintah Git Dasar</h2>
+            <p class="panel-desc">Klik tombol salin untuk menyalin perintah.</p>
+          </div>
+        </div>
+
+        <div class="command-list">
+          <div class="command-item">
+            <div class="command-info">
+              <code>git status</code>
+              <span>Cek status perubahan file di repositori lokal</span>
+            </div>
+            <button
+              class="btn-copy"
+              type="button"
+              data-command="git status"
+            >
+              Salin
+            </button>
+          </div>
+
+          <div class="command-item">
+            <div class="command-info">
+              <code>git checkout -b fitur-baru</code>
+              <span>Membuat sekaligus berpindah ke branch baru</span>
+            </div>
+            <button
+              class="btn-copy"
+              type="button"
+              data-command="git checkout -b fitur-baru"
+            >
+              Salin
+            </button>
+          </div>
+
+          <div class="command-item">
+            <div class="command-info">
+              <code>git add . &amp;&amp; git commit -m "update modul"</code>
+              <span>Menambahkan semua perubahan dan membuat commit</span>
+            </div>
+            <button
+              class="btn-copy"
+              type="button"
+              data-command='git add . && git commit -m "update modul"'
+            >
+              Salin
+            </button>
+          </div>
+
+          <div class="command-item">
+            <div class="command-info">
+              <code>git push origin fitur-baru</code>
+              <span>Mengunggah branch lokal ke repositori GitHub</span>
+            </div>
+            <button
+              class="btn-copy"
+              type="button"
+              data-command="git push origin fitur-baru"
+            >
+              Salin
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="checklist-title">
+        <div class="panel-header">
+          <div>
+            <h2 id="checklist-title">Checklist Modul GitHub</h2>
+            <p class="panel-desc">
+              Tandai langkah yang sudah kamu selesaikan (<span id="progress-text">0/4 selesai</span>).
+            </p>
+          </div>
+          <button id="reset-checklist" class="btn-ghost" type="button">
+            Reset
+          </button>
+        </div>
+
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-wrap">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <ul class="checklist" id="checklist">
+          <li>
+            <label>
+              <input type="checkbox" data-step="init" />
+              <span>Inisialisasi repositori &amp; cek <code>README.md</code></span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" data-step="branch" />
+              <span>Buat branch baru sebelum melakukan perubahan</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" data-step="commit" />
+              <span>Lakukan <code>git add</code> dan <code>git commit</code></span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" data-step="push" />
+              <span>Push ke GitHub dan lakukan merge / Pull Request</span>
+            </label>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Modul WSOJ · Pertemuan 11 · Dibuat dengan HTML, CSS &amp; JavaScript</p>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script src="script.js"></script>
   </body>
