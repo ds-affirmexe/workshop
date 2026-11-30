@@ -172,6 +172,26 @@ function initChecklist() {
   updateProgress();
 }
 
+// 5. Sapaan Otomatis Berdasarkan Waktu
+function initGreeting() {
+  const greetingEl = document.getElementById("greeting");
+  if (!greetingEl) return;
+
+  const hour = new Date().getHours();
+  let sapaan = "Selamat Malam";
+
+  if (hour >= 4 && hour < 11) {
+    sapaan = "Selamat Pagi";
+  } else if (hour >= 11 && hour < 15) {
+    sapaan = "Selamat Siang";
+  } else if (hour >= 15 && hour < 18) {
+    sapaan = "Selamat Sore";
+  }
+
+  greetingEl.textContent = `Halo! ${sapaan}`;
+}
+
+initGreeting();
 initTheme();
 initGithubHighlight();
 initCopyButtons();
